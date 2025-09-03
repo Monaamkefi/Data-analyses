@@ -1,0 +1,8 @@
+"This project utilizes Python technology, specifically leveraging the Pandas library, 
+for the manipulation of an Excel file. The work is organized into three streams, 
+each requiring a duration ranging from 1 to 3 weeks:
+
+Stream 1: 1 week
+Stream 2: 3 weeks
+Stream 3: 2 weeks
+"
